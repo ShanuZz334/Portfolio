@@ -1,7 +1,7 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-01 13:36:30 IST`  
+> **Last Updated:** `2026-12-01 19:07:20 IST`  
 > **Host LAN Wi-Fi:** `172.26.90.56`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://cherry-attorneys-robots-prepare.trycloudflare.com/student/](https://cherry-attorneys-robots-prepare.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://cherry-attorneys-robots-prepare.trycloudflare.com/faculty/](https://cherry-attorneys-robots-prepare.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://cherry-attorneys-robots-prepare.trycloudflare.com/admin/](https://cherry-attorneys-robots-prepare.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://cherry-attorneys-robots-prepare.trycloudflare.com/](https://cherry-attorneys-robots-prepare.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://cherry-attorneys-robots-prepare.trycloudflare.com/health](https://cherry-attorneys-robots-prepare.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://electric-demand-west-beijing.trycloudflare.com/student/](https://electric-demand-west-beijing.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://electric-demand-west-beijing.trycloudflare.com/faculty/](https://electric-demand-west-beijing.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://electric-demand-west-beijing.trycloudflare.com/admin/](https://electric-demand-west-beijing.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://electric-demand-west-beijing.trycloudflare.com/](https://electric-demand-west-beijing.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://electric-demand-west-beijing.trycloudflare.com/health](https://electric-demand-west-beijing.trycloudflare.com/health)** |
 
 ---
 
