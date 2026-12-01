@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-11-25 23:58:59 IST`  
-> **Host LAN Wi-Fi:** `10.36.107.72`  
+> **Last Updated:** `2026-12-01 13:36:30 IST`  
+> **Host LAN Wi-Fi:** `172.26.90.56`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://responses-oklahoma-rider-calendars.trycloudflare.com/student/](https://responses-oklahoma-rider-calendars.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://responses-oklahoma-rider-calendars.trycloudflare.com/faculty/](https://responses-oklahoma-rider-calendars.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://responses-oklahoma-rider-calendars.trycloudflare.com/admin/](https://responses-oklahoma-rider-calendars.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://responses-oklahoma-rider-calendars.trycloudflare.com/](https://responses-oklahoma-rider-calendars.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://responses-oklahoma-rider-calendars.trycloudflare.com/health](https://responses-oklahoma-rider-calendars.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://cherry-attorneys-robots-prepare.trycloudflare.com/student/](https://cherry-attorneys-robots-prepare.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://cherry-attorneys-robots-prepare.trycloudflare.com/faculty/](https://cherry-attorneys-robots-prepare.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://cherry-attorneys-robots-prepare.trycloudflare.com/admin/](https://cherry-attorneys-robots-prepare.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://cherry-attorneys-robots-prepare.trycloudflare.com/](https://cherry-attorneys-robots-prepare.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://cherry-attorneys-robots-prepare.trycloudflare.com/health](https://cherry-attorneys-robots-prepare.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://10.36.107.72:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://10.36.107.72:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://10.36.107.72:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://10.36.107.72:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://10.36.107.72:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.26.90.56:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.26.90.56:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.26.90.56:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.26.90.56:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.26.90.56:5050/health` |
 
 ---
 
