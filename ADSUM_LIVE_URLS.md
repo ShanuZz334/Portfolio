@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-04 20:19:32 IST`  
-> **Host LAN Wi-Fi:** `172.16.0.2`  
+> **Last Updated:** `2026-12-04 21:13:30 IST`  
+> **Host LAN Wi-Fi:** `172.26.85.90`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://nor-stamps-latitude-enormous.trycloudflare.com/student/](https://nor-stamps-latitude-enormous.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://nor-stamps-latitude-enormous.trycloudflare.com/faculty/](https://nor-stamps-latitude-enormous.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://nor-stamps-latitude-enormous.trycloudflare.com/admin/](https://nor-stamps-latitude-enormous.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://nor-stamps-latitude-enormous.trycloudflare.com/](https://nor-stamps-latitude-enormous.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://nor-stamps-latitude-enormous.trycloudflare.com/health](https://nor-stamps-latitude-enormous.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://fewer-carnival-somewhere-postage.trycloudflare.com/student/](https://fewer-carnival-somewhere-postage.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://fewer-carnival-somewhere-postage.trycloudflare.com/faculty/](https://fewer-carnival-somewhere-postage.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://fewer-carnival-somewhere-postage.trycloudflare.com/admin/](https://fewer-carnival-somewhere-postage.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://fewer-carnival-somewhere-postage.trycloudflare.com/](https://fewer-carnival-somewhere-postage.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://fewer-carnival-somewhere-postage.trycloudflare.com/health](https://fewer-carnival-somewhere-postage.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.16.0.2:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.16.0.2:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.16.0.2:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.16.0.2:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.16.0.2:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.26.85.90:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.26.85.90:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.26.85.90:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.26.85.90:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.26.85.90:5050/health` |
 
 ---
 
