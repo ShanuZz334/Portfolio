@@ -1,7 +1,7 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-05 01:59:24 IST`  
+> **Last Updated:** `2026-12-05 02:15:40 IST`  
 > **Host LAN Wi-Fi:** `172.16.0.2`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://junior-sky-scotia-salvador.trycloudflare.com/student/](https://junior-sky-scotia-salvador.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://junior-sky-scotia-salvador.trycloudflare.com/faculty/](https://junior-sky-scotia-salvador.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://junior-sky-scotia-salvador.trycloudflare.com/admin/](https://junior-sky-scotia-salvador.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://junior-sky-scotia-salvador.trycloudflare.com/](https://junior-sky-scotia-salvador.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://junior-sky-scotia-salvador.trycloudflare.com/health](https://junior-sky-scotia-salvador.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://salon-majority-briefs-jenny.trycloudflare.com/student/](https://salon-majority-briefs-jenny.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://salon-majority-briefs-jenny.trycloudflare.com/faculty/](https://salon-majority-briefs-jenny.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://salon-majority-briefs-jenny.trycloudflare.com/admin/](https://salon-majority-briefs-jenny.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://salon-majority-briefs-jenny.trycloudflare.com/](https://salon-majority-briefs-jenny.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://salon-majority-briefs-jenny.trycloudflare.com/health](https://salon-majority-briefs-jenny.trycloudflare.com/health)** |
 
 ---
 
