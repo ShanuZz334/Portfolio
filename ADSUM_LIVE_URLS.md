@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-04 22:30:23 IST`  
-> **Host LAN Wi-Fi:** `172.26.85.90`  
+> **Last Updated:** `2026-12-04 23:28:56 IST`  
+> **Host LAN Wi-Fi:** `10.36.107.168`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://combination-solutions-before-harris.trycloudflare.com/student/](https://combination-solutions-before-harris.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://combination-solutions-before-harris.trycloudflare.com/faculty/](https://combination-solutions-before-harris.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://combination-solutions-before-harris.trycloudflare.com/admin/](https://combination-solutions-before-harris.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://combination-solutions-before-harris.trycloudflare.com/](https://combination-solutions-before-harris.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://combination-solutions-before-harris.trycloudflare.com/health](https://combination-solutions-before-harris.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://implies-routing-answer-funky.trycloudflare.com/student/](https://implies-routing-answer-funky.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://implies-routing-answer-funky.trycloudflare.com/faculty/](https://implies-routing-answer-funky.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://implies-routing-answer-funky.trycloudflare.com/admin/](https://implies-routing-answer-funky.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://implies-routing-answer-funky.trycloudflare.com/](https://implies-routing-answer-funky.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://implies-routing-answer-funky.trycloudflare.com/health](https://implies-routing-answer-funky.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.26.85.90:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.26.85.90:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.26.85.90:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.26.85.90:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.26.85.90:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://10.36.107.168:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://10.36.107.168:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://10.36.107.168:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://10.36.107.168:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://10.36.107.168:5050/health` |
 
 ---
 
