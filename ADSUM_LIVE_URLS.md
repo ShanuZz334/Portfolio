@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-01 22:58:07 IST`  
-> **Host LAN Wi-Fi:** `172.26.90.56`  
+> **Last Updated:** `2026-12-04 15:27:46 IST`  
+> **Host LAN Wi-Fi:** `10.141.117.153`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://insight-marshall-layout-bidder.trycloudflare.com/student/](https://insight-marshall-layout-bidder.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://insight-marshall-layout-bidder.trycloudflare.com/faculty/](https://insight-marshall-layout-bidder.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://insight-marshall-layout-bidder.trycloudflare.com/admin/](https://insight-marshall-layout-bidder.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://insight-marshall-layout-bidder.trycloudflare.com/](https://insight-marshall-layout-bidder.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://insight-marshall-layout-bidder.trycloudflare.com/health](https://insight-marshall-layout-bidder.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://hours-cleaner-bald-any.trycloudflare.com/student/](https://hours-cleaner-bald-any.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://hours-cleaner-bald-any.trycloudflare.com/faculty/](https://hours-cleaner-bald-any.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://hours-cleaner-bald-any.trycloudflare.com/admin/](https://hours-cleaner-bald-any.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://hours-cleaner-bald-any.trycloudflare.com/](https://hours-cleaner-bald-any.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://hours-cleaner-bald-any.trycloudflare.com/health](https://hours-cleaner-bald-any.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.26.90.56:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.26.90.56:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.26.90.56:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.26.90.56:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.26.90.56:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://10.141.117.153:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://10.141.117.153:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://10.141.117.153:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://10.141.117.153:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://10.141.117.153:5050/health` |
 
 ---
 
