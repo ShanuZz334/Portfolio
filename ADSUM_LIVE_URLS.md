@@ -1,7 +1,7 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-05 00:30:36 IST`  
+> **Last Updated:** `2026-12-05 00:45:12 IST`  
 > **Host LAN Wi-Fi:** `10.36.107.168`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://engaged-stream-virginia-frontier.trycloudflare.com/student/](https://engaged-stream-virginia-frontier.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://engaged-stream-virginia-frontier.trycloudflare.com/faculty/](https://engaged-stream-virginia-frontier.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://engaged-stream-virginia-frontier.trycloudflare.com/admin/](https://engaged-stream-virginia-frontier.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://engaged-stream-virginia-frontier.trycloudflare.com/](https://engaged-stream-virginia-frontier.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://engaged-stream-virginia-frontier.trycloudflare.com/health](https://engaged-stream-virginia-frontier.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://ballot-pure-notices-elsewhere.trycloudflare.com/student/](https://ballot-pure-notices-elsewhere.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://ballot-pure-notices-elsewhere.trycloudflare.com/faculty/](https://ballot-pure-notices-elsewhere.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://ballot-pure-notices-elsewhere.trycloudflare.com/admin/](https://ballot-pure-notices-elsewhere.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://ballot-pure-notices-elsewhere.trycloudflare.com/](https://ballot-pure-notices-elsewhere.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://ballot-pure-notices-elsewhere.trycloudflare.com/health](https://ballot-pure-notices-elsewhere.trycloudflare.com/health)** |
 
 ---
 
