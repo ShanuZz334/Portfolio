@@ -1,7 +1,7 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-04 20:02:39 IST`  
+> **Last Updated:** `2026-12-04 20:19:32 IST`  
 > **Host LAN Wi-Fi:** `172.16.0.2`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://pipeline-finite-diving-caps.trycloudflare.com/student/](https://pipeline-finite-diving-caps.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://pipeline-finite-diving-caps.trycloudflare.com/faculty/](https://pipeline-finite-diving-caps.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://pipeline-finite-diving-caps.trycloudflare.com/admin/](https://pipeline-finite-diving-caps.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://pipeline-finite-diving-caps.trycloudflare.com/](https://pipeline-finite-diving-caps.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://pipeline-finite-diving-caps.trycloudflare.com/health](https://pipeline-finite-diving-caps.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://nor-stamps-latitude-enormous.trycloudflare.com/student/](https://nor-stamps-latitude-enormous.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://nor-stamps-latitude-enormous.trycloudflare.com/faculty/](https://nor-stamps-latitude-enormous.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://nor-stamps-latitude-enormous.trycloudflare.com/admin/](https://nor-stamps-latitude-enormous.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://nor-stamps-latitude-enormous.trycloudflare.com/](https://nor-stamps-latitude-enormous.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://nor-stamps-latitude-enormous.trycloudflare.com/health](https://nor-stamps-latitude-enormous.trycloudflare.com/health)** |
 
 ---
 
