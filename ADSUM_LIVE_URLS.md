@@ -1,7 +1,7 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-05 00:58:05 IST`  
+> **Last Updated:** `2026-12-05 01:46:22 IST`  
 > **Host LAN Wi-Fi:** `10.36.107.168`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://influence-fragrances-poetry-appearing.trycloudflare.com/student/](https://influence-fragrances-poetry-appearing.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://influence-fragrances-poetry-appearing.trycloudflare.com/faculty/](https://influence-fragrances-poetry-appearing.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://influence-fragrances-poetry-appearing.trycloudflare.com/admin/](https://influence-fragrances-poetry-appearing.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://influence-fragrances-poetry-appearing.trycloudflare.com/](https://influence-fragrances-poetry-appearing.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://influence-fragrances-poetry-appearing.trycloudflare.com/health](https://influence-fragrances-poetry-appearing.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://developmental-char-forwarding-execute.trycloudflare.com/student/](https://developmental-char-forwarding-execute.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://developmental-char-forwarding-execute.trycloudflare.com/faculty/](https://developmental-char-forwarding-execute.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://developmental-char-forwarding-execute.trycloudflare.com/admin/](https://developmental-char-forwarding-execute.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://developmental-char-forwarding-execute.trycloudflare.com/](https://developmental-char-forwarding-execute.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://developmental-char-forwarding-execute.trycloudflare.com/health](https://developmental-char-forwarding-execute.trycloudflare.com/health)** |
 
 ---
 
