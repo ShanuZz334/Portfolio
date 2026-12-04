@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-05 01:46:22 IST`  
-> **Host LAN Wi-Fi:** `10.36.107.168`  
+> **Last Updated:** `2026-12-05 01:59:24 IST`  
+> **Host LAN Wi-Fi:** `172.16.0.2`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://developmental-char-forwarding-execute.trycloudflare.com/student/](https://developmental-char-forwarding-execute.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://developmental-char-forwarding-execute.trycloudflare.com/faculty/](https://developmental-char-forwarding-execute.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://developmental-char-forwarding-execute.trycloudflare.com/admin/](https://developmental-char-forwarding-execute.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://developmental-char-forwarding-execute.trycloudflare.com/](https://developmental-char-forwarding-execute.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://developmental-char-forwarding-execute.trycloudflare.com/health](https://developmental-char-forwarding-execute.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://junior-sky-scotia-salvador.trycloudflare.com/student/](https://junior-sky-scotia-salvador.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://junior-sky-scotia-salvador.trycloudflare.com/faculty/](https://junior-sky-scotia-salvador.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://junior-sky-scotia-salvador.trycloudflare.com/admin/](https://junior-sky-scotia-salvador.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://junior-sky-scotia-salvador.trycloudflare.com/](https://junior-sky-scotia-salvador.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://junior-sky-scotia-salvador.trycloudflare.com/health](https://junior-sky-scotia-salvador.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://10.36.107.168:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://10.36.107.168:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://10.36.107.168:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://10.36.107.168:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://10.36.107.168:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.16.0.2:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.16.0.2:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.16.0.2:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.16.0.2:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.16.0.2:5050/health` |
 
 ---
 
