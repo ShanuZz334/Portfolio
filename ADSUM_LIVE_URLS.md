@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-04 15:51:08 IST`  
-> **Host LAN Wi-Fi:** `10.141.117.153`  
+> **Last Updated:** `2026-12-04 20:02:39 IST`  
+> **Host LAN Wi-Fi:** `172.16.0.2`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://assignment-config-tue-pray.trycloudflare.com/student/](https://assignment-config-tue-pray.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://assignment-config-tue-pray.trycloudflare.com/faculty/](https://assignment-config-tue-pray.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://assignment-config-tue-pray.trycloudflare.com/admin/](https://assignment-config-tue-pray.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://assignment-config-tue-pray.trycloudflare.com/](https://assignment-config-tue-pray.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://assignment-config-tue-pray.trycloudflare.com/health](https://assignment-config-tue-pray.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://pipeline-finite-diving-caps.trycloudflare.com/student/](https://pipeline-finite-diving-caps.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://pipeline-finite-diving-caps.trycloudflare.com/faculty/](https://pipeline-finite-diving-caps.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://pipeline-finite-diving-caps.trycloudflare.com/admin/](https://pipeline-finite-diving-caps.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://pipeline-finite-diving-caps.trycloudflare.com/](https://pipeline-finite-diving-caps.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://pipeline-finite-diving-caps.trycloudflare.com/health](https://pipeline-finite-diving-caps.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://10.141.117.153:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://10.141.117.153:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://10.141.117.153:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://10.141.117.153:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://10.141.117.153:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.16.0.2:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.16.0.2:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.16.0.2:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.16.0.2:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.16.0.2:5050/health` |
 
 ---
 
