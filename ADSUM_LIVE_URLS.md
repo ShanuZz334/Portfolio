@@ -1,7 +1,7 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-04 23:28:56 IST`  
+> **Last Updated:** `2026-12-05 00:30:36 IST`  
 > **Host LAN Wi-Fi:** `10.36.107.168`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://implies-routing-answer-funky.trycloudflare.com/student/](https://implies-routing-answer-funky.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://implies-routing-answer-funky.trycloudflare.com/faculty/](https://implies-routing-answer-funky.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://implies-routing-answer-funky.trycloudflare.com/admin/](https://implies-routing-answer-funky.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://implies-routing-answer-funky.trycloudflare.com/](https://implies-routing-answer-funky.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://implies-routing-answer-funky.trycloudflare.com/health](https://implies-routing-answer-funky.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://engaged-stream-virginia-frontier.trycloudflare.com/student/](https://engaged-stream-virginia-frontier.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://engaged-stream-virginia-frontier.trycloudflare.com/faculty/](https://engaged-stream-virginia-frontier.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://engaged-stream-virginia-frontier.trycloudflare.com/admin/](https://engaged-stream-virginia-frontier.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://engaged-stream-virginia-frontier.trycloudflare.com/](https://engaged-stream-virginia-frontier.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://engaged-stream-virginia-frontier.trycloudflare.com/health](https://engaged-stream-virginia-frontier.trycloudflare.com/health)** |
 
 ---
 
