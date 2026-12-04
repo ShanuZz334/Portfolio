@@ -1,7 +1,7 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-04 15:29:18 IST`  
+> **Last Updated:** `2026-12-04 15:51:08 IST`  
 > **Host LAN Wi-Fi:** `10.141.117.153`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://maintaining-launch-firms-designated.trycloudflare.com/student/](https://maintaining-launch-firms-designated.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://maintaining-launch-firms-designated.trycloudflare.com/faculty/](https://maintaining-launch-firms-designated.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://maintaining-launch-firms-designated.trycloudflare.com/admin/](https://maintaining-launch-firms-designated.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://maintaining-launch-firms-designated.trycloudflare.com/](https://maintaining-launch-firms-designated.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://maintaining-launch-firms-designated.trycloudflare.com/health](https://maintaining-launch-firms-designated.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://assignment-config-tue-pray.trycloudflare.com/student/](https://assignment-config-tue-pray.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://assignment-config-tue-pray.trycloudflare.com/faculty/](https://assignment-config-tue-pray.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://assignment-config-tue-pray.trycloudflare.com/admin/](https://assignment-config-tue-pray.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://assignment-config-tue-pray.trycloudflare.com/](https://assignment-config-tue-pray.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://assignment-config-tue-pray.trycloudflare.com/health](https://assignment-config-tue-pray.trycloudflare.com/health)** |
 
 ---
 
