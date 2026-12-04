@@ -1,7 +1,7 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-04 21:13:30 IST`  
+> **Last Updated:** `2026-12-04 22:30:23 IST`  
 > **Host LAN Wi-Fi:** `172.26.85.90`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://fewer-carnival-somewhere-postage.trycloudflare.com/student/](https://fewer-carnival-somewhere-postage.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://fewer-carnival-somewhere-postage.trycloudflare.com/faculty/](https://fewer-carnival-somewhere-postage.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://fewer-carnival-somewhere-postage.trycloudflare.com/admin/](https://fewer-carnival-somewhere-postage.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://fewer-carnival-somewhere-postage.trycloudflare.com/](https://fewer-carnival-somewhere-postage.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://fewer-carnival-somewhere-postage.trycloudflare.com/health](https://fewer-carnival-somewhere-postage.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://combination-solutions-before-harris.trycloudflare.com/student/](https://combination-solutions-before-harris.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://combination-solutions-before-harris.trycloudflare.com/faculty/](https://combination-solutions-before-harris.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://combination-solutions-before-harris.trycloudflare.com/admin/](https://combination-solutions-before-harris.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://combination-solutions-before-harris.trycloudflare.com/](https://combination-solutions-before-harris.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://combination-solutions-before-harris.trycloudflare.com/health](https://combination-solutions-before-harris.trycloudflare.com/health)** |
 
 ---
 
