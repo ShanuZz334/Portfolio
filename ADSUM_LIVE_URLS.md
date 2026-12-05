@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-05 22:58:19 IST`  
-> **Host LAN Wi-Fi:** `10.36.101.100`  
+> **Last Updated:** `2026-12-06 01:28:15 IST`  
+> **Host LAN Wi-Fi:** `172.16.0.2`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://globe-intervals-yeah-certificates.trycloudflare.com/student/](https://globe-intervals-yeah-certificates.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://globe-intervals-yeah-certificates.trycloudflare.com/faculty/](https://globe-intervals-yeah-certificates.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://globe-intervals-yeah-certificates.trycloudflare.com/admin/](https://globe-intervals-yeah-certificates.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://globe-intervals-yeah-certificates.trycloudflare.com/](https://globe-intervals-yeah-certificates.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://globe-intervals-yeah-certificates.trycloudflare.com/health](https://globe-intervals-yeah-certificates.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://grocery-wash-succeed-yeah.trycloudflare.com/student/](https://grocery-wash-succeed-yeah.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://grocery-wash-succeed-yeah.trycloudflare.com/faculty/](https://grocery-wash-succeed-yeah.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://grocery-wash-succeed-yeah.trycloudflare.com/admin/](https://grocery-wash-succeed-yeah.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://grocery-wash-succeed-yeah.trycloudflare.com/](https://grocery-wash-succeed-yeah.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://grocery-wash-succeed-yeah.trycloudflare.com/health](https://grocery-wash-succeed-yeah.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://10.36.101.100:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://10.36.101.100:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://10.36.101.100:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://10.36.101.100:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://10.36.101.100:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.16.0.2:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.16.0.2:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.16.0.2:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.16.0.2:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.16.0.2:5050/health` |
 
 ---
 
