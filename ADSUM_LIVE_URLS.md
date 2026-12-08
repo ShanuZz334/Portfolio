@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-08 18:54:49 IST`  
-> **Host LAN Wi-Fi:** `172.26.83.107`  
+> **Last Updated:** `2026-12-08 19:50:03 IST`  
+> **Host LAN Wi-Fi:** `172.16.0.2`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://observations-incurred-rehab-vinyl.trycloudflare.com/student/](https://observations-incurred-rehab-vinyl.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://observations-incurred-rehab-vinyl.trycloudflare.com/faculty/](https://observations-incurred-rehab-vinyl.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://observations-incurred-rehab-vinyl.trycloudflare.com/admin/](https://observations-incurred-rehab-vinyl.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://observations-incurred-rehab-vinyl.trycloudflare.com/](https://observations-incurred-rehab-vinyl.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://observations-incurred-rehab-vinyl.trycloudflare.com/health](https://observations-incurred-rehab-vinyl.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://podcast-glow-magazine-lopez.trycloudflare.com/student/](https://podcast-glow-magazine-lopez.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://podcast-glow-magazine-lopez.trycloudflare.com/faculty/](https://podcast-glow-magazine-lopez.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://podcast-glow-magazine-lopez.trycloudflare.com/admin/](https://podcast-glow-magazine-lopez.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://podcast-glow-magazine-lopez.trycloudflare.com/](https://podcast-glow-magazine-lopez.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://podcast-glow-magazine-lopez.trycloudflare.com/health](https://podcast-glow-magazine-lopez.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.26.83.107:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.26.83.107:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.26.83.107:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.26.83.107:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.26.83.107:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.16.0.2:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.16.0.2:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.16.0.2:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.16.0.2:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.16.0.2:5050/health` |
 
 ---
 
