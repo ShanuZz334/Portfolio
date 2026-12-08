@@ -1,7 +1,7 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-08 18:40:33 IST`  
+> **Last Updated:** `2026-12-08 18:54:49 IST`  
 > **Host LAN Wi-Fi:** `172.26.83.107`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://fighting-transmission-warriors-buzz.trycloudflare.com/student/](https://fighting-transmission-warriors-buzz.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://fighting-transmission-warriors-buzz.trycloudflare.com/faculty/](https://fighting-transmission-warriors-buzz.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://fighting-transmission-warriors-buzz.trycloudflare.com/admin/](https://fighting-transmission-warriors-buzz.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://fighting-transmission-warriors-buzz.trycloudflare.com/](https://fighting-transmission-warriors-buzz.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://fighting-transmission-warriors-buzz.trycloudflare.com/health](https://fighting-transmission-warriors-buzz.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://observations-incurred-rehab-vinyl.trycloudflare.com/student/](https://observations-incurred-rehab-vinyl.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://observations-incurred-rehab-vinyl.trycloudflare.com/faculty/](https://observations-incurred-rehab-vinyl.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://observations-incurred-rehab-vinyl.trycloudflare.com/admin/](https://observations-incurred-rehab-vinyl.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://observations-incurred-rehab-vinyl.trycloudflare.com/](https://observations-incurred-rehab-vinyl.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://observations-incurred-rehab-vinyl.trycloudflare.com/health](https://observations-incurred-rehab-vinyl.trycloudflare.com/health)** |
 
 ---
 
