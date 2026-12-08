@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-06 01:28:15 IST`  
-> **Host LAN Wi-Fi:** `172.16.0.2`  
+> **Last Updated:** `2026-12-08 18:40:33 IST`  
+> **Host LAN Wi-Fi:** `172.26.83.107`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://grocery-wash-succeed-yeah.trycloudflare.com/student/](https://grocery-wash-succeed-yeah.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://grocery-wash-succeed-yeah.trycloudflare.com/faculty/](https://grocery-wash-succeed-yeah.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://grocery-wash-succeed-yeah.trycloudflare.com/admin/](https://grocery-wash-succeed-yeah.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://grocery-wash-succeed-yeah.trycloudflare.com/](https://grocery-wash-succeed-yeah.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://grocery-wash-succeed-yeah.trycloudflare.com/health](https://grocery-wash-succeed-yeah.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://fighting-transmission-warriors-buzz.trycloudflare.com/student/](https://fighting-transmission-warriors-buzz.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://fighting-transmission-warriors-buzz.trycloudflare.com/faculty/](https://fighting-transmission-warriors-buzz.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://fighting-transmission-warriors-buzz.trycloudflare.com/admin/](https://fighting-transmission-warriors-buzz.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://fighting-transmission-warriors-buzz.trycloudflare.com/](https://fighting-transmission-warriors-buzz.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://fighting-transmission-warriors-buzz.trycloudflare.com/health](https://fighting-transmission-warriors-buzz.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.16.0.2:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.16.0.2:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.16.0.2:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.16.0.2:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.16.0.2:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.26.83.107:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.26.83.107:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.26.83.107:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.26.83.107:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.26.83.107:5050/health` |
 
 ---
 
