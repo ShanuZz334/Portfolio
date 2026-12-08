@@ -1,2 +1,2 @@
-https://chorus-raleigh-pushing-administrative.trycloudflare.com
-http://10.248.189.153:8000
+https://waves-statement-assembled-biodiversity.trycloudflare.com
+http://172.16.0.2:8000
