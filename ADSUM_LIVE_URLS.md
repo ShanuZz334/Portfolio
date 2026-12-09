@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-08 20:23:36 IST`  
-> **Host LAN Wi-Fi:** `172.16.0.2`  
+> **Last Updated:** `2026-12-09 13:27:02 IST`  
+> **Host LAN Wi-Fi:** `10.36.97.173`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://oriented-ancient-air-infants.trycloudflare.com/student/](https://oriented-ancient-air-infants.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://oriented-ancient-air-infants.trycloudflare.com/faculty/](https://oriented-ancient-air-infants.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://oriented-ancient-air-infants.trycloudflare.com/admin/](https://oriented-ancient-air-infants.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://oriented-ancient-air-infants.trycloudflare.com/](https://oriented-ancient-air-infants.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://oriented-ancient-air-infants.trycloudflare.com/health](https://oriented-ancient-air-infants.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://against-gave-trains-psychological.trycloudflare.com/student/](https://against-gave-trains-psychological.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://against-gave-trains-psychological.trycloudflare.com/faculty/](https://against-gave-trains-psychological.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://against-gave-trains-psychological.trycloudflare.com/admin/](https://against-gave-trains-psychological.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://against-gave-trains-psychological.trycloudflare.com/](https://against-gave-trains-psychological.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://against-gave-trains-psychological.trycloudflare.com/health](https://against-gave-trains-psychological.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.16.0.2:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.16.0.2:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.16.0.2:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.16.0.2:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.16.0.2:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://10.36.97.173:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://10.36.97.173:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://10.36.97.173:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://10.36.97.173:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://10.36.97.173:5050/health` |
 
 ---
 
