@@ -1,8 +1,8 @@
 # ADSUM — Autonomous Presence Fortress Live Portal Links
 
 > **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
-> **Last Updated:** `2026-12-09 13:27:02 IST`  
-> **Host LAN Wi-Fi:** `10.36.97.173`  
+> **Last Updated:** `2026-12-09 13:56:03 IST`  
+> **Host LAN Wi-Fi:** `10.34.72.41`  
 > **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
 
 ---
@@ -27,11 +27,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Direct Rotating Live URL |
 | :--- | :--- |
-| **📱 Student Mobile Web App** | **[https://against-gave-trains-psychological.trycloudflare.com/student/](https://against-gave-trains-psychological.trycloudflare.com/student/)** |
-| **🎓 Teacher / Faculty Portal** | **[https://against-gave-trains-psychological.trycloudflare.com/faculty/](https://against-gave-trains-psychological.trycloudflare.com/faculty/)** |
-| **🛡️ Administrator Governance** | **[https://against-gave-trains-psychological.trycloudflare.com/admin/](https://against-gave-trains-psychological.trycloudflare.com/admin/)** |
-| **🌐 Master Ecosystem Hub** | **[https://against-gave-trains-psychological.trycloudflare.com/](https://against-gave-trains-psychological.trycloudflare.com/)** |
-| **⚡ Core Backend Health** | **[https://against-gave-trains-psychological.trycloudflare.com/health](https://against-gave-trains-psychological.trycloudflare.com/health)** |
+| **📱 Student Mobile Web App** | **[https://eds-ratings-projectors-elements.trycloudflare.com/student/](https://eds-ratings-projectors-elements.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://eds-ratings-projectors-elements.trycloudflare.com/faculty/](https://eds-ratings-projectors-elements.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://eds-ratings-projectors-elements.trycloudflare.com/admin/](https://eds-ratings-projectors-elements.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://eds-ratings-projectors-elements.trycloudflare.com/](https://eds-ratings-projectors-elements.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://eds-ratings-projectors-elements.trycloudflare.com/health](https://eds-ratings-projectors-elements.trycloudflare.com/health)** |
 
 ---
 
@@ -39,11 +39,11 @@ Alternate high-speed edge URL for testing on external phones & laptops:
 
 | Portal Tier | Localhost URL | LAN Wi-Fi URL |
 | :--- | :--- | :--- |
-| **📱 Student Web App** | `http://localhost:8050/student/` | `http://10.36.97.173:8050/student/` |
-| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://10.36.97.173:8050/faculty/` |
-| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://10.36.97.173:8050/admin/` |
-| **🌐 Master Hub** | `http://localhost:8050/` | `http://10.36.97.173:8050/` |
-| **⚡ Backend Health** | `http://localhost:5050/health` | `http://10.36.97.173:5050/health` |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://10.34.72.41:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://10.34.72.41:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://10.34.72.41:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://10.34.72.41:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://10.34.72.41:5050/health` |
 
 ---
 
