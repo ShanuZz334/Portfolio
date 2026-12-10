@@ -1,0 +1,57 @@
+# Hicsum — Autonomous Presence Fortress Live Portal Links
+
+> **Status:** Live Cloudflare Dual Tunnel Active (Permanent Domain + Rotating Edge)  
+> **Last Updated:** `2026-12-10 22:31:38 IST`  
+> **Host LAN Wi-Fi:** `172.16.0.2`  
+> **Local Gateway Port:** `8050` | **Backend API Port:** `5050`  
+
+---
+
+### Permanent Institutional Domain Links (Always Active)
+
+These permanent HTTPS endpoints are statically bound and never change:
+
+| Portal Tier | Direct Live URL | Purpose |
+| :--- | :--- | :--- |
+| **📱 Student Mobile Web App** | **[https://api.praxistrade.website/student/](https://api.praxistrade.website/student/)** | Student Check-In HUD, BLE Mesh, Timetable, Analytics |
+| **🎓 Teacher / Faculty Portal** | **[https://api.praxistrade.website/faculty/](https://api.praxistrade.website/faculty/)** | Live Podium Radar, Ultrasonic Broadcast, Seating Topology |
+| **🛡️ Administrator Governance** | **[https://api.praxistrade.website/admin/](https://api.praxistrade.website/admin/)** | Geofence Polygon Builder, Anti-Spoof Telemetry Bus |
+| **🌐 Master Ecosystem Hub** | **[https://api.praxistrade.website/](https://api.praxistrade.website/)** | Single-Origin Launcher & Unified Gateway |
+| **⚡ Core Backend Health** | **[https://api.praxistrade.website/health](https://api.praxistrade.website/health)** | REST API Gateway Health Endpoint |
+
+---
+
+### Dynamic Rotating Cloudflare Edge Links (Alternate Quick Tunnel)
+
+Alternate high-speed edge URL for testing on external phones & laptops:
+
+| Portal Tier | Direct Rotating Live URL |
+| :--- | :--- |
+| **📱 Student Mobile Web App** | **[https://deadline-knights-lat-feof.trycloudflare.com/student/](https://deadline-knights-lat-feof.trycloudflare.com/student/)** |
+| **🎓 Teacher / Faculty Portal** | **[https://deadline-knights-lat-feof.trycloudflare.com/faculty/](https://deadline-knights-lat-feof.trycloudflare.com/faculty/)** |
+| **🛡️ Administrator Governance** | **[https://deadline-knights-lat-feof.trycloudflare.com/admin/](https://deadline-knights-lat-feof.trycloudflare.com/admin/)** |
+| **🌐 Master Ecosystem Hub** | **[https://deadline-knights-lat-feof.trycloudflare.com/](https://deadline-knights-lat-feof.trycloudflare.com/)** |
+| **⚡ Core Backend Health** | **[https://deadline-knights-lat-feof.trycloudflare.com/health](https://deadline-knights-lat-feof.trycloudflare.com/health)** |
+
+---
+
+### Localhost & LAN Access (For Same PC or Wi-Fi Testing)
+
+| Portal Tier | Localhost URL | LAN Wi-Fi URL |
+| :--- | :--- | :--- |
+| **📱 Student Web App** | `http://localhost:8050/student/` | `http://172.16.0.2:8050/student/` |
+| **🎓 Teacher Portal** | `http://localhost:8050/faculty/` | `http://172.16.0.2:8050/faculty/` |
+| **🛡️ Admin Governance** | `http://localhost:8050/admin/` | `http://172.16.0.2:8050/admin/` |
+| **🌐 Master Hub** | `http://localhost:8050/` | `http://172.16.0.2:8050/` |
+| **⚡ Backend Health** | `http://localhost:5050/health` | `http://172.16.0.2:5050/health` |
+
+---
+
+### Live Verification Features Active
+1. **Tier 1 (Student Mobile App):** Flutter Web edition with 3.5s sequenced HUD (`GPS -> BLE Mesh -> Ultrasound -> Face`).
+2. **Tier 2 (Faculty Web Portal):** HTML5 Web Audio $17.1 - 18.2\text{ kHz}$ acoustic synthesizer, interactive live force-directed mesh visualizer, and manual audit override.
+3. **Tier 3 (Admin Web Dashboard):** Jordan Curve Ray-Casting campus polygon builder, real-time anti-tamper fraud stream, and hardware UUID unbind registry.
+4. **Hicsum Core Backend:** 80-point trust fortress engine intercepting the door-crack corridor eavesdropper attack vector.
+
+*Auto-generated and committed by `Hicsum Master Orchestrator`.*
+
